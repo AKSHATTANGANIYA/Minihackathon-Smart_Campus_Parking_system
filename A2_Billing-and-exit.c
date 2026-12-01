@@ -1,8 +1,8 @@
-/* PERSON 2 - Vehicle Exit and Billing */
+/* Shriyansh Supaker - Vehicle Exit and Billing */
 #include "parking.h"
 
 int calculateFee(int minutes) {
-    int hours = (minutes + 59) / 60; /* round up to whole hours */
+    int hours = (minutes + 59) / 60; 
     if (hours < 1) hours = 1;
     int fee = FIRST_HOUR_FEE + (hours - 1) * EXTRA_HOUR_FEE;
     return fee > MAX_FEE ? MAX_FEE : fee;
@@ -46,7 +46,7 @@ void exitVehicle(void) {
                    "TOTAL FEE", calculateFee(minutes));
             printf(CYAN "  └────────────────────────────────┘\n" RESET);
 
-            lot[slot].reg[0] = '\0'; /* release the parking slot */
+            lot[slot].reg[0] = '\0'; 
             printDashboard();
         }
     }

@@ -1,4 +1,4 @@
-/* PERSON 3 - User Interface, Menu and Integration */
+/* Akshat Tanganiya - User Interface, Menu and Integration */
 #include "parking.h"
 
 void pauseScreen(void) {

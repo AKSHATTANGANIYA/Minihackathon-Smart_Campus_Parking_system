@@ -27,7 +27,6 @@ struct Vehicle {
 
 extern struct Vehicle lot[TOTAL_SPACES];
 
-/* Person 1: vehicle and parking management */
 void clearInput(void);
 void readReg(char reg[]);
 int readTime(char prompt[]);
@@ -35,12 +34,10 @@ int findSlot(char reg[]);
 int countFree(void);
 void enterVehicle(void);
 
-/* Person 2: exit and billing */
 int calculateFee(int minutes);
 void printReceiptLine(char label[], char value[]);
 void exitVehicle(void);
 
-/* Person 3: interface and program integration */
 void pauseScreen(void);
 void printBanner(void);
 void printDashboard(void);

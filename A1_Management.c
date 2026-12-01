@@ -1,7 +1,6 @@
-/* PERSON 1 - Vehicle and Parking Management */
+/* Sushant kumar - Vehicle and Parking Management */
 #include "parking.h"
 
-/* Shared parking data is defined here and used by the other files. */
 struct Vehicle lot[TOTAL_SPACES] = {0};
 
 void clearInput(void) {
@@ -34,7 +33,6 @@ int readTime(char prompt[]) {
     return -1;
 }
 
-/* Returns the matching slot, or -1 if not found. */
 int findSlot(char reg[]) {
     for (int i = 0; i < TOTAL_SPACES; i++)
         if (strcmp(lot[i].reg, reg) == 0)
