@@ -3,6 +3,10 @@
 A console-based parking management program written in C. It tracks vehicles entering and leaving a small campus car park, blocks duplicate entries, shows live availability, and prints a receipt with the parking fee when a vehicle exits.
 
 **By APEX**
+**Team Members -**
+1. Akshat Taganiya - UI
+2. Shriyansh Supaker - Billing and exit
+3. Sushant - Management
 
 ---
 
@@ -144,5 +148,4 @@ VEHICLE EXIT
 - **Single-day only**: times are `HH:MM` with no date, so overnight stays are not supported; an exit time earlier than the entry time is rejected.
 - **Registration format**: up to 19 characters with no spaces (input is read up to the first whitespace).
 - **Fixed capacity**: changing the number of slots requires editing `TOTAL_SPACES` and recompiling.
-
 ---
