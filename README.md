@@ -6,7 +6,7 @@ A console-based parking management program written in C. It tracks vehicles ente
 **Team Members -**
 1. Akshat Taganiya - UI
 2. Shriyansh Supaker - Billing and exit
-3. Sushant - Management
+3. Sushant Kumar - Management
 
 ---
 
